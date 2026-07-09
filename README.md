@@ -2,7 +2,21 @@
 
 **University of Southern California** | **Student:** Sreekant Baheti
 
-A complete collection of homework assignments and the final project for CSCI 544 - Applied NLP. Each folder contains the problem set PDF, solution code/notebooks, and (where size permits) the dataset.
+A complete collection of homework assignments, lecture slides, and the final project for CSCI 544, Applied Natural Language Processing. Each homework folder contains the problem set PDF, solution code/notebooks, and (where size permits) the dataset. The [Course Slides](./Course%20Slides/) folder holds the full set of lecture decks.
+
+---
+
+## Repository Structure
+
+```
+Applied-NLP-USC/
+├── Course Slides/      ← lecture decks (15 PDFs)
+├── Homework-1/         ← Sentiment Analysis & Text Preprocessing
+├── Homework-2/         ← Word Embeddings (Word2Vec)
+├── Homework-3/         ← HMM-based POS Tagging
+├── Homework-4/         ← BiLSTM Named Entity Recognition
+└── Project/            ← Final Project
+```
 
 ---
 
@@ -15,6 +29,30 @@ A complete collection of homework assignments and the final project for CSCI 544
 | 3 | [Homework-3](./Homework-3/) | HMM-based POS Tagging | Penn Treebank |
 | 4 | [Homework-4](./Homework-4/) | BiLSTM Named Entity Recognition | CoNLL-2003 |
 | - | [Project](./Project/) | Final Project | - |
+
+---
+
+## Lecture Slides
+
+The [Course Slides](./Course%20Slides/) folder contains the CSCI 544 lecture decks:
+
+| Slide | Topic |
+|-------|-------|
+| introduction | Course Introduction |
+| classification | Text Classification |
+| word_embedding | Word Embeddings |
+| mlp-cnn | MLP and CNN |
+| sequence-labeling-l | Sequence Labeling |
+| dependency-parsing | Dependency Parsing |
+| nmt-seq2seq | Neural Machine Translation (Seq2Seq) |
+| advances-nmt | Advances in NMT |
+| transformer-I | Transformer (Part I) |
+| transformer-II | Transformer (Part II) |
+| pretraining | Pretraining |
+| advanced-xfm-II | Advanced Transformers (Part II) |
+| advanced-xfm-moe | Mixture of Experts |
+| dgm | Deep Generative Models |
+| distributed-training | Distributed Training |
 
 ---
 
