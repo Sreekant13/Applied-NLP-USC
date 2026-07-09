@@ -1,4 +1,4 @@
-# CSCI 544 — Applied Natural Language Processing
+# CSCI 544 - Applied Natural Language Processing
 
 **University of Southern California** | **Student:** Sreekant Baheti
 
